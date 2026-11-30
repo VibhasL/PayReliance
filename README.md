@@ -62,8 +62,9 @@ Persistence has the lowest MAE; random forest has the lowest RMSE and highest RÂ
 
 See [metrics](Results/model_metrics.csv), [predictions](Results/predictions.csv), [stability rankings](Results/bank_stability.csv) and [bank errors](Results/bank_errors.csv).
 
-## Demonstration video
-Public video link pending. Replace this line with the accessible demonstration video link before submission.
+## Project Demonstration
+
+[Watch the PayReliance Project Demonstration](https://drive.google.com/file/d/1-hqX_-EJG6Vt7pD33rDMls2dx-OsJBXz/view?usp=sharing)
 
 ## Documentation
 - [Final report](Report/PayReliance_Final_Report.pdf)
